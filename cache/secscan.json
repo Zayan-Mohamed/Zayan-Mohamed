@@ -2,11 +2,11 @@
   "repos_scanned": 41,
   "repos_failed": 0,
   "files_scanned": 2384,
-  "commits_scanned": 1969,
+  "commits_scanned": 1972,
   "findings": 21,
   "findings_high": 2,
-  "duration_ms": 29219,
+  "duration_ms": 53626,
   "version": "2.2.4",
-  "scanned_at": "2026-12-27 11:02 UTC",
+  "scanned_at": "2026-12-28 12:56 UTC",
   "history_gaps": 0
 }
